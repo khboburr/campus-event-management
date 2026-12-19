@@ -1,0 +1,6 @@
+*.class
+events_data.txt
+.idea/
+*.iml
+.vscode/
+out/
